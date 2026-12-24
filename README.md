@@ -1,1 +1,3 @@
-official site :3
+obsolete :/
+
+use https://github.com/meteorbee/IDCAT-F instead
